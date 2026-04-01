@@ -1,0 +1,12 @@
+streamlit
+google-generativeai
+openai-whisper
+pydub
+gtts
+opencv-python
+pillow
+streamlit-mic-recorder
+langdetect
+PyPDF2
+python-docx
+googletrans==4.0.0rc1
